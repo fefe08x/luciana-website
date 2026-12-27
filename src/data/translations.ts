@@ -1,5 +1,3 @@
-import { PENDING, type ProfileValue } from './profile'
-
 export type Language = 'es' | 'en'
 
 export interface Translations {
@@ -14,17 +12,26 @@ export interface Translations {
     contact: string
     openMenu: string
     closeMenu: string
+    menuLabel: string
     languageLabel: string
+    skipToContent: string
   }
   hero: {
     welcome: string
     role: string
+    intro: string
     cta: string
+    contactCta: string
     photoAlt: string
+    photoPending: string
+    badge: string
   }
   about: {
     title: string
-    body: ProfileValue<string>
+    lead: string
+    pendingTitle: string
+    pendingBody: string
+    topics: string[]
   }
   education: {
     title: string
@@ -32,10 +39,13 @@ export interface Translations {
     degree: string
     status: string
     complementary: string
+    universityPending: string
+    complementaryPending: string
   }
   approach: {
     title: string
-    body: ProfileValue<string>
+    pendingTitle: string
+    pendingBody: string
   }
   contact: {
     title: string
@@ -44,9 +54,16 @@ export interface Translations {
     instagram: string
     email: string
     unavailable: string
+    pendingTitle: string
+    pendingBody: string
   }
   footer: {
     rights: string
+    navLabel: string
+    backToTop: string
+  }
+  common: {
+    inProgress: string
   }
 }
 
@@ -64,17 +81,28 @@ export const translations: Record<Language, Translations> = {
       contact: 'Contacto',
       openMenu: 'Abrir menú',
       closeMenu: 'Cerrar menú',
-      languageLabel: 'Cambiar idioma',
+      menuLabel: 'Navegación principal',
+      languageLabel: 'Idioma',
+      skipToContent: 'Saltar al contenido',
     },
     hero: {
       welcome: 'Bienvenido/a',
       role: 'Estudiante avanzada de Psicología',
+      intro:
+        'Un espacio personal y profesional para conocer mi recorrido y mi mirada dentro de la psicología.',
       cta: 'Conocer más',
+      contactCta: 'Contacto',
       photoAlt: 'Fotografía de Luciana Alma Luna',
+      photoPending: 'Retrato próximamente',
+      badge: 'Formación en Psicología',
     },
     about: {
       title: 'Sobre mí',
-      body: PENDING,
+      lead: 'Un espacio para conocerme un poco más.',
+      pendingTitle: 'Mi historia, muy pronto',
+      pendingBody:
+        'Estoy preparando este espacio para contarte sobre mi recorrido, mis intereses y aquello que me inspira dentro de la psicología.',
+      topics: ['Quién soy', 'Intereses', 'Trayectoria'],
     },
     education: {
       title: 'Formación académica',
@@ -82,10 +110,15 @@ export const translations: Record<Language, Translations> = {
       degree: 'Carrera',
       status: 'Estado académico',
       complementary: 'Formación complementaria',
+      universityPending: 'La universidad se confirmará próximamente.',
+      complementaryPending:
+        'La formación complementaria se compartirá próximamente.',
     },
     approach: {
       title: 'Mi enfoque',
-      body: PENDING,
+      pendingTitle: 'Mi enfoque profesional, en preparación',
+      pendingBody:
+        'Próximamente voy a compartir aquí la mirada y los principios que acompañan mi camino dentro de la psicología.',
     },
     contact: {
       title: 'Contacto',
@@ -94,9 +127,17 @@ export const translations: Record<Language, Translations> = {
       instagram: 'Instagram',
       email: 'Correo electrónico',
       unavailable: 'Próximamente',
+      pendingTitle: 'Muy pronto podremos estar en contacto',
+      pendingBody:
+        'Estoy preparando mis canales de contacto. Próximamente vas a encontrar aquí la forma de comunicarte conmigo.',
     },
     footer: {
       rights: 'Todos los derechos reservados.',
+      navLabel: 'Navegación',
+      backToTop: 'Volver arriba',
+    },
+    common: {
+      inProgress: 'En preparación',
     },
   },
   en: {
@@ -112,17 +153,28 @@ export const translations: Record<Language, Translations> = {
       contact: 'Contact',
       openMenu: 'Open menu',
       closeMenu: 'Close menu',
-      languageLabel: 'Change language',
+      menuLabel: 'Main navigation',
+      languageLabel: 'Language',
+      skipToContent: 'Skip to content',
     },
     hero: {
       welcome: 'Welcome',
       role: 'Advanced undergraduate Psychology student',
+      intro:
+        'A personal and professional space to get to know my journey and my perspective within psychology.',
       cta: 'Learn more',
+      contactCta: 'Contact',
       photoAlt: 'Photograph of Luciana Alma Luna',
+      photoPending: 'Portrait coming soon',
+      badge: 'Psychology studies',
     },
     about: {
       title: 'About me',
-      body: PENDING,
+      lead: 'A space to get to know me a little better.',
+      pendingTitle: 'My story, coming soon',
+      pendingBody:
+        'I am preparing this space to tell you about my journey, my interests and what inspires me within psychology.',
+      topics: ['Who I am', 'Interests', 'Journey'],
     },
     education: {
       title: 'Academic background',
@@ -130,10 +182,14 @@ export const translations: Record<Language, Translations> = {
       degree: 'Degree',
       status: 'Academic status',
       complementary: 'Additional training',
+      universityPending: 'University details coming soon.',
+      complementaryPending: 'Additional training will be shared soon.',
     },
     approach: {
       title: 'My approach',
-      body: PENDING,
+      pendingTitle: 'My professional approach, in preparation',
+      pendingBody:
+        'Soon I will share here the perspective and principles that guide my path within psychology.',
     },
     contact: {
       title: 'Contact',
@@ -142,9 +198,17 @@ export const translations: Record<Language, Translations> = {
       instagram: 'Instagram',
       email: 'Email',
       unavailable: 'Coming soon',
+      pendingTitle: 'We will be able to connect soon',
+      pendingBody:
+        'I am preparing my contact channels. Soon you will find here how to get in touch with me.',
     },
     footer: {
       rights: 'All rights reserved.',
+      navLabel: 'Navigation',
+      backToTop: 'Back to top',
+    },
+    common: {
+      inProgress: 'In preparation',
     },
   },
 }
