@@ -4,6 +4,7 @@ export interface Translations {
   meta: {
     title: string
     description: string
+    locale: string
   }
   nav: {
     about: string
@@ -32,6 +33,10 @@ export interface Translations {
     pendingTitle: string
     pendingBody: string
     topics: string[]
+    experienceTitle: string
+    institution: string
+    period: string
+    responsibilities: string
   }
   education: {
     title: string
@@ -53,6 +58,7 @@ export interface Translations {
     whatsapp: string
     instagram: string
     email: string
+    linkedin: string
     unavailable: string
     pendingTitle: string
     pendingBody: string
@@ -73,6 +79,7 @@ export const translations: Record<Language, Translations> = {
       title: 'Luciana Alma Luna | Estudiante avanzada de Psicología',
       description:
         'Sitio profesional de Luciana Alma Luna, estudiante avanzada de Psicología.',
+      locale: 'es_AR',
     },
     nav: {
       about: 'Sobre mí',
@@ -101,8 +108,12 @@ export const translations: Record<Language, Translations> = {
       lead: 'Un espacio para conocerme un poco más.',
       pendingTitle: 'Mi historia, muy pronto',
       pendingBody:
-        'Estoy preparando este espacio para contarte sobre mi recorrido, mis intereses y aquello que me inspira dentro de la psicología.',
-      topics: ['Quién soy', 'Intereses', 'Trayectoria'],
+        'Estoy preparando este espacio para contarte sobre quién soy, mis intereses y aquello que me inspira dentro de la psicología.',
+      topics: ['Quién soy', 'Intereses', 'Motivaciones'],
+      experienceTitle: 'Trayectoria',
+      institution: 'Institución',
+      period: 'Período',
+      responsibilities: 'Funciones y responsabilidades',
     },
     education: {
       title: 'Formación académica',
@@ -126,6 +137,7 @@ export const translations: Record<Language, Translations> = {
       whatsapp: 'WhatsApp',
       instagram: 'Instagram',
       email: 'Correo electrónico',
+      linkedin: 'LinkedIn',
       unavailable: 'Próximamente',
       pendingTitle: 'Muy pronto podremos estar en contacto',
       pendingBody:
@@ -145,6 +157,7 @@ export const translations: Record<Language, Translations> = {
       title: 'Luciana Alma Luna | Advanced Undergraduate Psychology Student',
       description:
         'Professional website of Luciana Alma Luna, advanced undergraduate Psychology student.',
+      locale: 'en_US',
     },
     nav: {
       about: 'About me',
@@ -173,8 +186,12 @@ export const translations: Record<Language, Translations> = {
       lead: 'A space to get to know me a little better.',
       pendingTitle: 'My story, coming soon',
       pendingBody:
-        'I am preparing this space to tell you about my journey, my interests and what inspires me within psychology.',
-      topics: ['Who I am', 'Interests', 'Journey'],
+        'I am preparing this space to tell you about who I am, my interests and what inspires me within psychology.',
+      topics: ['Who I am', 'Interests', 'Motivations'],
+      experienceTitle: 'Experience',
+      institution: 'Institution',
+      period: 'Period',
+      responsibilities: 'Responsibilities',
     },
     education: {
       title: 'Academic background',
@@ -197,6 +214,7 @@ export const translations: Record<Language, Translations> = {
       whatsapp: 'WhatsApp',
       instagram: 'Instagram',
       email: 'Email',
+      linkedin: 'LinkedIn',
       unavailable: 'Coming soon',
       pendingTitle: 'We will be able to connect soon',
       pendingBody:

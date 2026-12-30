@@ -7,9 +7,9 @@ interface LanguageSwitchProps {
   className?: string
 }
 
-const options: { value: Language; label: string }[] = [
-  { value: 'es', label: 'ES' },
-  { value: 'en', label: 'EN' },
+const options: { value: Language; label: string; name: string }[] = [
+  { value: 'es', label: 'ES', name: 'Español' },
+  { value: 'en', label: 'EN', name: 'English' },
 ]
 
 export function LanguageSwitch({
@@ -22,7 +22,7 @@ export function LanguageSwitch({
     <div
       role="group"
       aria-label={label}
-      className={`inline-flex items-center rounded-full border border-ink/10 bg-white/70 p-1 ${className}`}
+      className={`inline-flex items-center rounded-full border border-mauve/20 bg-white/75 p-1 ${className}`}
     >
       {options.map((option) => {
         const active = language === option.value
@@ -32,11 +32,12 @@ export function LanguageSwitch({
             key={option.value}
             type="button"
             onClick={() => onChange(option.value)}
+            aria-label={option.name}
             aria-pressed={active}
             className={`rounded-full px-3 py-1 text-[0.68rem] font-semibold tracking-[0.18em] uppercase transition-colors duration-300 ${
               active
-                ? 'bg-sage-dark text-cream'
-                : 'text-ink/75 hover:text-sage-dark'
+                ? 'bg-ink text-white'
+                : 'text-ink/75 hover:bg-blush/70 hover:text-ink'
             }`}
           >
             {option.label}

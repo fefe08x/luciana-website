@@ -16,18 +16,18 @@ export function Approach({ language, t }: ApproachProps) {
   return (
     <section
       id="enfoque"
-      className="relative overflow-hidden py-24 sm:py-28 lg:py-32"
+      className="relative overflow-hidden bg-blush py-24 sm:py-28 lg:py-32"
     >
       <div
-        className="pointer-events-none absolute top-1/2 left-1/2 h-[30rem] w-[30rem] -translate-x-1/2 -translate-y-1/2 rounded-full border border-sage-dark/10"
+        className="pointer-events-none absolute top-1/2 left-1/2 h-[30rem] w-[30rem] -translate-x-1/2 -translate-y-1/2 rounded-full border border-mauve/20"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute top-1/2 left-1/2 h-[22rem] w-[22rem] -translate-x-1/2 -translate-y-1/2 rounded-full border border-sage-dark/10"
+        className="pointer-events-none absolute top-1/2 left-1/2 h-[22rem] w-[22rem] -translate-x-1/2 -translate-y-1/2 rounded-full border border-mauve/20"
         aria-hidden="true"
       />
       <div
-        className="animate-soft-pulse pointer-events-none absolute top-1/2 left-1/2 h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-sage/15 blur-3xl"
+        className="animate-soft-pulse pointer-events-none absolute top-1/2 left-1/2 h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-pastel-rose/35 blur-3xl"
         aria-hidden="true"
       />
 
@@ -43,14 +43,14 @@ export function Approach({ language, t }: ApproachProps) {
         <Reveal delay={120}>
           <div className="relative mx-auto mt-12 max-w-3xl">
             <BotanicalBranch
-              className="pointer-events-none absolute top-0 -left-10 hidden h-48 w-28 -rotate-12 text-sage-dark/25 sm:block"
+              className="pointer-events-none absolute top-0 -left-10 hidden h-48 w-28 -rotate-12 text-mauve/30 sm:block"
             />
             <BotanicalBranch
-              className="pointer-events-none absolute -right-10 bottom-0 hidden h-48 w-28 rotate-[168deg] text-sage-dark/25 sm:block"
+              className="pointer-events-none absolute -right-10 bottom-0 hidden h-48 w-28 rotate-[168deg] text-mauve/30 sm:block"
             />
 
-            <div className="relative rounded-[2.5rem] border border-sage-dark/10 bg-white/75 px-8 py-12 shadow-[0_30px_70px_-45px_rgba(82,105,90,0.4)] sm:px-12 sm:py-14">
-              <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-sage/20 text-sage-dark">
+            <div className="relative rounded-[2.5rem] border border-mauve/20 bg-white/80 px-8 py-12 shadow-soft sm:px-12 sm:py-14">
+              <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-pastel-rose/35 text-ink">
                 <Compass size={22} strokeWidth={1.5} aria-hidden="true" />
               </span>
 
@@ -66,9 +66,9 @@ export function Approach({ language, t }: ApproachProps) {
                   <p className="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-ink/80">
                     {t.approach.pendingBody}
                   </p>
-                  <p className="mt-8 inline-flex items-center gap-2 rounded-full border border-sage-dark/15 bg-cream/80 px-4 py-1.5 text-[0.68rem] font-semibold tracking-[0.22em] text-sage-dark uppercase">
+                  <p className="mt-8 inline-flex items-center gap-2 rounded-full border border-mauve/20 bg-blush/80 px-4 py-1.5 text-[0.68rem] font-semibold tracking-[0.22em] text-ink uppercase">
                     <span
-                      className="h-1.5 w-1.5 rounded-full bg-sage-dark"
+                      className="h-1.5 w-1.5 rounded-full bg-mauve"
                       aria-hidden="true"
                     />
                     {t.common.inProgress}

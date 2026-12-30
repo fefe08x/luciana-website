@@ -1,10 +1,19 @@
 @import "tailwindcss";
 
 @theme {
-  --color-cream: #f5f1e9;
-  --color-sage: #a3b5a0;
-  --color-sage-dark: #52695a;
-  --color-ink: #383b36;
+  --color-warm-white: #fffafb;
+  --color-blush: #fceff3;
+  --color-pastel-rose: #e5b5c3;
+  --color-mauve: #c58fa1;
+  --color-ink: #49383f;
+
+  --shadow-soft: 0 30px 70px -45px rgba(73, 56, 63, 0.28);
+  --shadow-feature: 0 30px 70px -40px rgba(73, 56, 63, 0.32);
+  --shadow-hero: 0 30px 80px -40px rgba(73, 56, 63, 0.28);
+  --shadow-float: 0 18px 40px -24px rgba(73, 56, 63, 0.26);
+  --shadow-hover: 0 18px 35px -25px rgba(197, 143, 161, 0.4);
+  --shadow-menu: 0 24px 60px -30px rgba(73, 56, 63, 0.22);
+  --shadow-cta: 0 14px 30px -16px rgba(73, 56, 63, 0.32);
 
   --font-sans: "Karla", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
@@ -55,17 +64,21 @@
   }
 
   body {
-    @apply bg-cream font-sans text-ink antialiased;
+    @apply bg-warm-white font-sans text-ink antialiased;
   }
 
   ::selection {
-    background-color: var(--color-sage);
+    background-color: var(--color-pastel-rose);
     color: var(--color-ink);
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-sage-dark);
+    outline: 2px solid var(--color-ink);
     outline-offset: 3px;
+  }
+
+  footer a:focus-visible {
+    outline-color: var(--color-ink);
   }
 }
 

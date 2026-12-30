@@ -11,10 +11,10 @@ function App() {
   const { language, setLanguage, t } = useLanguage()
 
   return (
-    <div className="relative min-h-screen overflow-x-clip bg-cream">
+    <div className="relative min-h-screen overflow-x-clip bg-warm-white">
       <a
         href="#contenido"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:rounded-full focus:bg-sage-dark focus:px-5 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-cream"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:rounded-full focus:bg-ink focus:px-5 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-white"
       >
         {t.nav.skipToContent}
       </a>

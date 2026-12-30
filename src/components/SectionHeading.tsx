@@ -23,19 +23,19 @@ export function SectionHeading({
       >
         <span
           className={`text-xs font-semibold tracking-[0.3em] uppercase ${
-            light ? 'text-sage' : 'text-sage-dark'
+            light ? 'text-white/70' : 'text-ink/80'
           }`}
         >
           {index}
         </span>
         <span
-          className={`h-px w-10 ${light ? 'bg-sage/50' : 'bg-sage-dark/30'}`}
+          className={`h-px w-10 ${light ? 'bg-white/40' : 'bg-mauve/50'}`}
           aria-hidden="true"
         />
       </div>
       <h2
         className={`mt-5 font-display text-4xl leading-[1.05] font-medium sm:text-5xl lg:text-[3.5rem] ${
-          light ? 'text-cream' : 'text-ink'
+          light ? 'text-white' : 'text-ink'
         }`}
       >
         {title}
